@@ -1,0 +1,12 @@
+{
+  "accion": "crear_proyecto",
+  "proyecto": {
+    "nombre": "mi_api",
+    "archivos": [
+      {
+        "ruta": "mi_api/app.py",
+        "contenido": "print(\"Hola\")"
+      }
+    ]
+  }
+}
